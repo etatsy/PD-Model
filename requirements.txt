@@ -1,0 +1,6 @@
+h2o
+jupyter
+matplotlib
+numpy
+pandas
+scikit-learn
